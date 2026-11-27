@@ -7,7 +7,7 @@
 /* 1. Configurações gerais da página */
 body {
     font-family: Arial, sans-serif;
-    background-color: #f8f8f8;
+    background-color: #3700ff;
     margin: 0;
     padding: 30px;
 }
@@ -31,7 +31,7 @@ body {
 
 /* 3. Título principal */
 h1 {
-    color: #000000;
+    color: #2600ff;
     margin-bottom: 20px;
 }
 
